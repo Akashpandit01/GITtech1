@@ -1,0 +1,62 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+    
+</head>
+<body>
+    
+    <!-- <input type="text" placeholder="username"><br>
+    <input type="email"  placeholder="email"><br>
+    <input type="password" placeholder="email"><br>
+    <button onClick="handleClick()">Submit Form</button> -->
+
+    
+    <!-- <div id="hoverDiv" style="width:200px; height: 200px; background-color:lightblue; ">Hover on me</div> -->
+   
+    <div id="parentdiv" style="padding: 20px;background-color: pink; width: 300px; height: 300px;">
+        <div id="childdiv" style="padding: 30px; background-color: lightgreen; width: 150px; height: 150px;"> </div>
+    </div>
+
+
+</body>
+<script>
+        // function handleClick (){
+        //     alert("the button is clicked");
+        //     console.log("the button is clicked");
+        //     document.body.style.backgroundColor="Red"
+        // }
+
+    //   let div=document.getElementById("hoverDiv")
+        
+        // div.addEventListener("mouseover",()=>{
+        //     div.style.backgroundColor="green";
+        // });
+        // div.addEventListener("mouseout",()=>{
+        //     div.style.backgroundColor="lightblue"
+        // })
+
+        // div.addEventListener("click",()=>{
+        //     div.style.backgroundColor="red";
+    //     // })
+    //    isBlue=true;
+    //     div.addEventListener("mouseover",()=>{
+    //         div.style.backgroundColor=isBlue?"lightgreen":"lightblue";
+    //         isBlue=!isBlue;
+    //     })
+
+
+
+
+   document.getElementById('parentdiv').addEventListener('click',()=>{
+    alert("parent div clcked")
+   })
+
+   document.getElementById("childdiv").addEventListener('click',(event)=>{
+    alert("child div clicked")
+    event.stopPropagation();
+   })
+    </script>
+</html>
